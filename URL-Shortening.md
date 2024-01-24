@@ -5,4 +5,8 @@
 * Non-Functional
 > 1. Low latency
 > 2. High Availability
+* Length of the URL
+* Factors affecting the length of our URL
+* Characters needs include in the URL
+
 
