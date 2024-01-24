@@ -1,8 +1,8 @@
 ## Requirement
 * Functional
-1. From the given URL create its short URL
-2. Redirect user to given long URL when user tries to access Short URL
+        1. From the given URL create its short URL
+        2. Redirect user to given long URL when user tries to access Short URL
 * Non-Functional
-1. Low latency
-2. High Availability
+        1. Low latency
+        2. High Availability
 
