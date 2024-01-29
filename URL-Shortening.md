@@ -1,3 +1,7 @@
+
+### URL shorteners core functionalities
+> 1. Generating short link for a given URL
+> 2. Redirecting users to the original URL who has access the short link
 ## Requirement
 * Functional
 > 1. From the given URL create its short URL
