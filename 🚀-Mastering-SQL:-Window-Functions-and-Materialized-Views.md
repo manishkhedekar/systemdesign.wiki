@@ -40,3 +40,62 @@ SELECT
 FROM sales
 GROUP BY region, product_id;
 `
+This view can be refreshed daily to provide fast access to sales summaries.
+
+<html>
+<body>
+<!--StartFragment--><h2>🧩 When to Use What?</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="___i31lg00 f10pi13n f14t3ns0 f1nbblvp fat0sn4 f1ov4xf1 fekwl8i f1lmfglv f1oz7aqm f1abmfm4 f1w619qj f16h0jq8">
+Feature | Use Case | Pros | Cons
+-- | -- | -- | --
+Row-wise analytics without collapsing data | Dynamic, flexible | May be slower on large datasets
+Precomputed results for performance | Fast query response | Requires refresh strategy
+
+</div>
+<hr>
+<h2>🛠️ More SQL Examples</h2>
+<h3>🧮 Running Total with Window Function</h3><!--EndFragment-->
+</body>
+</html>
+
+`SELECT
+  order_id,
+  customer_id,
+  order_date,
+  SUM(order_amount) OVER (PARTITION BY customer_id ORDER BY order_date) AS running_total
+FROM orders;`
+⏪ **Lag Analysis**
+`SELECT
+  employee_id,
+  salary,
+  LAG(salary, 1) OVER (ORDER BY employee_id) AS previous_salary
+FROM employees;
+`
+🔄 **Refreshing a Materialized View**
+`REFRESH MATERIALIZED VIEW sales_summary;`
+
+🔚 **Conclusion**
+SQL Window Functions and Materialized Views are indispensable tools for modern data professionals. Whether you're building real-time dashboards or performing deep analytics, these features help you write smarter, faster, and more scalable queries.
